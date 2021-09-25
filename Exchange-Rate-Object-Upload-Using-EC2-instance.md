@@ -40,7 +40,7 @@ The remediation of the project was done with a python script being deployed on a
 - **Step 6** - Create a CRON JOB to automate the scripts from running every hour. Use [CRONJOB](https://crontab.guru/#*_*_*_*) for your detailed understanding of CRON. for the script we add a cron job to run every hour. We do the same also for the automation script. 
 To open a cron Job use command `crontab -e` which displays the edit for your cron job. Use `crontab -l` to display your cron jobs.
 
-<details>![image](uploads/a868765ce9a8af2e34f8c7637f3cc55d/image.png)<summary>Click to see remediation policies</summary></details>
+![automation](https://github.com/davcaulcrick/gitrepo/blob/main/wiki_images/Screen%20Shot%202021-09-24%20at%206.32.22%20PM.png)
 
 To get the directory of python type `which python`
 To get the directory of python type `which bash`
@@ -48,8 +48,10 @@ The cron tab keeps running
 
 
 - **Step 7** – Once the proper roles has been assigned, your EC2 would deploy the function to s3, and make the required remediation.
+![upload to s3](https://github.com/davcaulcrick/gitrepo/blob/main/wiki_images/Screen%20Shot%202021-09-24%20at%207.05.18%20PM.png)
+
 
 - **Step 8** – Create an SNS to send email that an object was added to your bucket. First create an sns topic and add subscriptions. 
 click here to access [boto3 config client](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/config.html)
-
+![SNS Message](https://github.com/davcaulcrick/gitrepo/blob/main/wiki_images/Screen%20Shot%202021-09-24%20at%207.03.18%20PM.png)
 
